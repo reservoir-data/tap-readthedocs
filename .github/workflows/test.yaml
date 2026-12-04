@@ -24,12 +24,6 @@ jobs:
     with:
       pre-commit: true
       lint-args: -m check
-      runtime-paths: |
-        tap_readthedocs/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_READTHEDOCS_TOKEN=${{ secrets.TAP_READTHEDOCS_TOKEN }}
