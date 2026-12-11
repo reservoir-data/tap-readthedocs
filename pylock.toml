@@ -163,10 +163,10 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1b
 
 [[packages]]
 name = "idna"
-version = "3.20"
+version = "3.21"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz", upload-time = 2026-09-17T14:11:04Z, size = 216463, hashes = { sha256 = "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl", upload-time = 2026-09-17T14:11:03Z, size = 69583, hashes = { sha256 = "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz", upload-time = 2026-12-04T01:41:56Z, size = 225738, hashes = { sha256 = "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl", upload-time = 2026-12-04T01:41:55Z, size = 69750, hashes = { sha256 = "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7" } }]
 
 [[packages]]
 name = "inflection"
@@ -184,10 +184,10 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/18/53/84099323c2ec4be
 
 [[packages]]
 name = "jsonpath-ng"
-version = "1.16.0"
+version = "1.17.0"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/ca/15/bfb28139fc18edbc8a360aff4bd98be981065410eeabdf10b8d3ea8f982f/jsonpath_ng-1.16.0.tar.gz", upload-time = 2026-11-04T14:37:02Z, size = 124800, hashes = { sha256 = "a81066736e00d47d0c2b5c510d12b78d09b40fd1ec954e7beff1954a55606099" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/59/a7/189b9c567504a84670cac5375bac7a1a1e2e2de260caae4298bbfc9b3168/jsonpath_ng-1.16.0-py3-none-any.whl", upload-time = 2026-11-04T14:37:00Z, size = 86201, hashes = { sha256 = "c5e28ddd70ebcaeba9af3c2b880933fbfeb108b5e68c9edb84e1b57803091218" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/57/f4/adb52f19b9fca982ae52b85fb444a5b6a5635b0b2970be3ef24a87ef4d10/jsonpath_ng-1.17.0.tar.gz", upload-time = 2026-12-01T00:09:17Z, size = 129131, hashes = { sha256 = "779a24f77c1dce34ed24027afc24f27438e34b931ef40f85b768ea071ced24e9" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/4e/07/f775b290a5708098c6555454b3a2525b6836c566866879c073efb52d4af5/jsonpath_ng-1.17.0-py3-none-any.whl", upload-time = 2026-12-01T00:09:16Z, size = 87009, hashes = { sha256 = "5a44c1d0a02d3f83228256a4a87fcab017f843bf3e0c091a5bb0054fa89431db" } }]
 
 [[packages]]
 name = "jsonschema"
@@ -219,10 +219,10 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/b1/29/c028a0731e20203
 
 [[packages]]
 name = "platformdirs"
-version = "4.14.8"
+version = "4.14.9"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/71/18/0b0d99f5bf164f04a7a9534c3dbdbe4d5fd2b382667685ad40c192c4d3d1/platformdirs-4.14.8.tar.gz", upload-time = 2026-11-20T08:14:52Z, size = 87203, hashes = { sha256 = "96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/5b/be/373cc7341f53bfd3acba3e5db62433fd960a45fcf73ad64a5f4d27e74910/platformdirs-4.14.8-py3-none-any.whl", upload-time = 2026-11-20T08:14:51Z, size = 94267, hashes = { sha256 = "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/d6/96/549558270586699a271a18b1111482dc3fc39baa0ef61d183e230d2c961d/platformdirs-4.14.9.tar.gz", upload-time = 2026-11-27T20:53:44Z, size = 87729, hashes = { sha256 = "c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl", upload-time = 2026-11-27T20:53:43Z, size = 94272, hashes = { sha256 = "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea" } }]
 
 [[packages]]
 name = "python-backoff"
@@ -485,10 +485,10 @@ wheels = [
 
 [[packages]]
 name = "singer-sdk"
-version = "0.55.0b7"
+version = "0.55.0b8"
 index = "https://pypi.org/simple"
-sdist = { url = "https://files.pythonhosted.org/packages/40/38/1a6489e23b7eb08f497f14dd0b2f13787606eaced819525ca0f2595be530/singer_sdk-0.55.0b7.tar.gz", upload-time = 2026-10-22T22:48:56Z, size = 1432766, hashes = { sha256 = "938e10e0377ca2422782d805a801cd15da1ec6661cfaa8dec4b007bef08728bf" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/ae/49/a0aaf0612c13e730af246ad318e4da3e5a6cf8aae37f910a8c31544e074e/singer_sdk-0.55.0b7-py3-none-any.whl", upload-time = 2026-10-22T22:48:55Z, size = 236411, hashes = { sha256 = "171652f1ba544cbab4e82b24a4ed2f8c29e9cd4e986ca2f786138b42803f1de2" } }]
+sdist = { url = "https://files.pythonhosted.org/packages/62/e8/e3f39b202174c71d68fd5f5cd4be4d3bb69ad52052365a0672347e0c3c88/singer_sdk-0.55.0b8.tar.gz", upload-time = 2026-11-27T00:43:08Z, size = 1438105, hashes = { sha256 = "51355bcf266982c2eabc3a2b4dd4e57d3cc883bafeb92e09b6514e0c3c1bbf92" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/00/17/a6422b07741d8734c0f7c463b4ce5ae16a42b2e194a8227ff80b89c17e0e/singer_sdk-0.55.0b8-py3-none-any.whl", upload-time = 2026-11-27T00:43:06Z, size = 239107, hashes = { sha256 = "e6531711153fff7920306578d2e401c2067070a201bf42af9116943583d2ec73" } }]
 
 [[packages]]
 name = "sqlalchemy"
